@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Comparador de Combustível</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js/script.js"></script>
+
+  
+  
+</head>
+<body>
+  <div class="container">
+    <h1>Comparador de Combustível</h1>
+    <label for="etanol">Preço do Etanol (R$):</label>
+    <input type="number" id="etanol" step="0.01" min="0">
+
+    <label for="gasolina">Preço da Gasolina (R$):</label>
+    <input type="number" id="gasolina" step="0.01" min="0">
+
+    <button onclick="calcular()">Calcular</button>
+
+    <div class="resultado" id="resultado">
+      Informe os valores acima e clique em "Calcular".
+    </div>
+  </div>
+
+
+</body>
+</html>
