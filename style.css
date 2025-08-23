@@ -1,23 +1,32 @@
-body {
-      font-family: Arial, sans-serif;
-      background: #f2f2f2;
-      padding: 50px;
-      display: flex;
-      justify-content: center;
-    }
+  body {
+  font-family: Arial, sans-serif;
+  background-image: url('imagens/postolaranja.jpeg');
+  background-repeat: no-repeat;     /* evita repetir a imagem */
+  background-size: cover;           /* faz a imagem cobrir toda a tela */
+  background-position: center;      /* centraliza a imagem */
+    margin: 0;                        /* tira espaçamento padrão */
+  padding: 50px; /* adiciona espaçamento ao redor */
+  display: flex; /* usa flexbox para centralizar */
+  justify-content: center; /* centraliza no meio da página */ 
+  align-items: center;              /* centraliza no meio da página */
+}
+
+
 
     .container {
       background: #ffffff;
       padding: 30px;
       border-radius: 10px;
-      box-shadow: 0 0 15px rgba(0,0,0,0.1);
-      max-width: 400px;
-      width: 100%;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1); /* sombra suave */
+      max-width: 400px; /* largura máxima */
+      width: 100%; /* largura total do container */
     }
 
     h1 {
       text-align: center;
       color: #333;
+      font-size: 1.5em;
+      padding-bottom: 20px;
     }
 
     label {
@@ -38,7 +47,7 @@ body {
       margin-top: 20px;
       width: 100%;
       padding: 12px;
-      background-color: #28a745;
+      background-color: #e6620b;
       border: none;
       color: white;
       font-size: 16px;
@@ -47,7 +56,7 @@ body {
     }
 
     button:hover {
-      background-color: #218838;
+      background-color: #146e11; /* cor ao passar o mouse */
     }
 
     .resultado {
@@ -58,4 +67,11 @@ body {
       text-align: center;
       font-weight: bold;
       color: #333;
+    }
+    .bomba-de-gasolina {
+      width: 50px;
+      vertical-align: middle;
+      margin-right: 0px;
+      float: left;
+      
     }
